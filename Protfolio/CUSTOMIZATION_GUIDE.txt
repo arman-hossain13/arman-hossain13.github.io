@@ -1,0 +1,140 @@
+=====================================================================
+  CUSTOMIZATION GUIDE - MY PORTFOLIO WEBSITE (for beginners)
+=====================================================================
+
+YOUR FILES (keep them together in ONE folder)
+  index.html            <- the website. YOUR INFORMATION IS AT THE TOP OF THIS FILE.
+  style.css             <- colors and design (you do not need to edit it)
+  main.js               <- makes the website work (you do not need to edit it)
+  CUSTOMIZATION_GUIDE.txt <- this guide
+  images/               <- create this folder yourself, for your photos
+
+---------------------------------------------------------------------
+STEP 1: OPEN THE FILE FOR EDITING
+---------------------------------------------------------------------
+  - Right-click index.html > "Open with" > Notepad (or VS Code, if you have it).
+  - Do NOT double-click it for editing; double-click only shows the website.
+  - Press Ctrl+F and search for:  EDIT HERE
+    You will land on the box called "MY PERSONAL INFORMATION - EDIT HERE".
+
+---------------------------------------------------------------------
+STEP 2: THE ONE GOLDEN RULE
+---------------------------------------------------------------------
+  Change ONLY the words between the quotation marks " ".
+
+  BEFORE:   email: "YOUR_EMAIL",
+  AFTER:    email: "name@gmail.com",
+
+  Do not delete: the quotation marks, the commas at the end of lines,
+  the square brackets [ ] or the curly braces { }.
+  Do not use a double quote " inside your text. Use a single quote ' instead.
+
+  Anything that still starts with YOUR_ means "not filled in yet".
+  Links with YOUR_ stay hidden. Images with YOUR_ show a placeholder.
+
+---------------------------------------------------------------------
+STEP 3: WHAT TO REPLACE (all 14 items)
+---------------------------------------------------------------------
+ 1. Full name       fullName: "MD. ARMAN HOSSAIN",
+      Already filled in. Change it only if needed.
+
+ 2. Professional title   title: "Graphic Designer & Digital Marketer",
+      Already filled in.
+
+ 3. Profile photo   photo: "YOUR_PROFILE_PHOTO.jpg",
+      a) Create a folder named  images  next to index.html.
+      b) Copy your photo into it, for example arman.jpg
+      c) Write:  photo: "images/arman.jpg",
+      The name must match exactly, including capital letters and .jpg/.png.
+      If the photo is missing, the website shows your initials instead.
+
+ 4. Location        location: "YOUR_LOCATION",
+      Example:  location: "Dhaka, Bangladesh",
+
+ 5. About Me        aboutMe: [ "YOUR_ABOUT_ME_PARAGRAPH_1", "YOUR_ABOUT_ME_PARAGRAPH_2" ],
+      Replace each text with one paragraph about you. Write only true things.
+      Need only one paragraph? Delete the second line and also the comma
+      at the end of the first line.
+
+ 6. Skills          skills: [ "Adobe Photoshop", "Adobe Illustrator", ... ],
+      One skill per line, each in quotes, with a comma after it (except the last).
+      Delete any skill you do not want to show. Add your own the same way.
+
+ 7. Services        services: [ { group: "...", title: "...", description: "..." }, ... ],
+      Each { } line is one service. Edit the title and description text.
+      To ADD a service: copy one whole { ... }, line, paste it below, edit it.
+      "group" decides the heading it appears under.
+
+ 8. Experience level   experience: "YOUR_EXPERIENCE_LEVEL",
+      Example:  experience: "Beginner",   or   "Intermediate"   or   "Experienced"
+      Write only what is true for you.
+
+ 9. Email address   email: "YOUR_EMAIL",
+      Example:  email: "name@gmail.com",
+
+10. WhatsApp number whatsapp: "YOUR_WHATSAPP",
+      Country code + number, digits only. No +, spaces or dashes.
+      Example format:  whatsapp: "8801XXXXXXXXX",   (replace the Xs)
+
+11. LinkedIn URL    linkedin: "YOUR_LINKEDIN_URL",
+      Open your LinkedIn profile in a browser, copy the address bar, paste it:
+      linkedin: "https://www.linkedin.com/in/your-name",
+
+12. Facebook URL    facebook: "YOUR_FACEBOOK_URL",
+      Same method:  facebook: "https://www.facebook.com/your.page",
+
+13. Portfolio project images
+      image: "YOUR_PROJECT_1_IMAGE.jpg",
+      Put the image in the images folder, then:  image: "images/project1.jpg",
+      Tip: use .jpg or .png, around 1200 pixels wide, under 500 KB each.
+
+14. Project titles and descriptions
+      title: "YOUR_PROJECT_1_TITLE",
+      description: "YOUR_PROJECT_1_DESCRIPTION",
+      Write the real project name and what you did.
+      category: groups projects into filter buttons (Branding, Social Media...).
+      link: optional. Paste a web link, or leave it as "" for none.
+
+      ADD a project:    copy one whole { ... }, line, paste below, edit it.
+      REMOVE a project: delete its whole { ... }, line.
+
+OPTIONAL items (below the numbered list): other links (Instagram, Behance,
+Fiverr, Upwork), the big top headline and intro, the work steps, and the
+common questions. You may leave them as they are.
+
+---------------------------------------------------------------------
+STEP 4: SAVE AND CHECK
+---------------------------------------------------------------------
+  1. Save the file (Ctrl+S).
+  2. Double-click index.html to view it in your browser. Press F5 to refresh.
+  3. Check every section, on your phone too.
+
+IF THE PAGE GOES BLANK OR SOMETHING BREAKS
+  You most likely deleted a quote " , a comma , or a bracket.
+  Look at the line you edited last and compare it with a similar line.
+  Use Ctrl+Z to undo, and try again with a small change.
+
+---------------------------------------------------------------------
+THE CONTACT FORM
+---------------------------------------------------------------------
+  This website is static (no server), so the form cannot send messages
+  by itself. When a visitor presses "Send by email", it opens THEIR email
+  app with the message ready, addressed to your email. This is normal
+  for GitHub Pages. Your email address is also shown as a clickable link.
+
+---------------------------------------------------------------------
+PUBLISHING ON GITHUB PAGES (free)
+---------------------------------------------------------------------
+  1. Create a free account on github.com and make a new public repository.
+  2. Upload index.html, style.css, main.js and the images folder.
+     index.html must be at the top level, not inside another folder.
+  3. Repository Settings > Pages > choose the main branch > Save.
+  4. After a few minutes, GitHub shows your website address.
+  To update later: edit index.html and upload it again to replace the old one.
+
+BEFORE YOU PUBLISH
+  Replace every YOUR_ value, or remove the section you do not need.
+  Use only true information: no invented reviews, results or numbers.
+  Reviews, statistics and client numbers can be added later when you have
+  real ones.
+=====================================================================
